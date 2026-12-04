@@ -1,0 +1,3 @@
+tool,full_backup_s,incremental_backup_s,restore_s,backup_size_mb,files_matched,files_not_matched
+rsync,1.514,0.31,0.931,48.7,50,0
+restic,1.873,1.07,1.73,53.02,50,0
