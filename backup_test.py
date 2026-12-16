@@ -71,6 +71,8 @@ def damage(folder, to_delete, to_modify):
         with open(os.path.join(folder, name), "r+b") as f:
             f.write(b"CORRUPTED DATA")
 
+ 
+
 for tool in ["rsync", "restic", "sha256sum"]:
     if shutil.which(tool) is None:
         print(tool, "is not installed, run: sudo apt install", tool)
