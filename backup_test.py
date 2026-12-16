@@ -43,14 +43,14 @@ def folder_size_mb(folder):
             total = total + os.path.getsize(os.path.join(root, name))
     return total / (1024 * 1024)
 
-def file_hash(path):
-    output = run(["sha256sum", path])
+def file_hash(doc_file):
+    output = run(["sha256sum", doc_file])
     return output.split()[0]
 
 def get_hashes(folder):
     hashes = {}
     for name in sorted(os.listdir(folder)):
-        hashes[name] = file_hash(os.path.join(folder, name))
+        hashes[name] = file_hash(os.doc_file.join(folder, name))
     return hashes
 
 def compare(original_hashes, folder):
